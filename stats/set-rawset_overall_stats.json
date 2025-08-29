@@ -1,0 +1,14 @@
+{
+    "benchmark": "set-rawset",
+    "passed_tests": [
+        "testConstructor0",
+        "testSize",
+        "testContains",
+        "testAdd",
+        "testRemove"
+    ],
+    "total_tests": 5,
+    "jar_path": "/nas/long_context_reasoning/revamp/src/reasoning/gt_benchmarks/set-rawset/build/libs/set-rawset-1.0.jar",
+    "output_dir": "/nas/long_context_reasoning/revamp/src/reasoning/gt_benchmarks/set-rawset/stats",
+    "failed": []
+}
